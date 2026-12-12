@@ -5,6 +5,7 @@ import CentroMediacion from './CentroMediacion';
 import NoticiasTestimonios from './NoticiasTestimonios';
 import logoFirma from './assets/logo-firma.png.jpg';
 import { useLanguage } from './LanguageContext';
+import ModalFestivo from './ModalFestivo';
 
 export default function App() {
   const { idioma, setIdioma, t } = useLanguage();
@@ -12,6 +13,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-neutral-50 text-slate-900 font-sans selection:bg-[#A88246]/20 selection:text-neutral-900">
+      <ModalFestivo />
       {/* Header */}
       <header className="sticky top-0 z-50 bg-neutral-50 border-b border-neutral-200">
         <div className="max-w-[1500px] mx-auto px-6 h-20 flex items-center justify-between">
