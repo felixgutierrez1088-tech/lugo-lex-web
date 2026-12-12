@@ -1,5 +1,7 @@
 import React from 'react';
 import logoFirma from './assets/logo-firma.png.jpg';
+import perspectivaBg from './assets/perspectiva-bg.jpg.jpeg';
+import testimoniosBg from './assets/testimonios-bg.jpg.jpeg';
 import { useLanguage } from './LanguageContext';
 
 const noticiasPorIdioma = {
@@ -60,10 +62,15 @@ export default function NoticiasTestimonios() {
 
   return (
     <>
-      {/* 1. Sección Perspectiva Jurídica */}
-      <section id="noticias" className="relative py-24 px-6 sm:px-12 xl:px-16 bg-[#e9ecef] border-t border-neutral-300 overflow-hidden">
-        {/* Fondo sutil tipo oficina */}
-        <div className="absolute inset-0 bg-neutral-200/50 backdrop-blur-[2px] pointer-events-none"></div>
+     {/* 1. Sección Perspectiva Jurídica */}
+      <section id="noticias" className="relative py-16 px-6 sm:px-12 xl:px-16 bg-[#e9ecef] border-[20px] border-[#C29B61] overflow-hidden">
+        {/* Imagen de fondo y velo sutil */}
+        <img
+          src={perspectivaBg}
+          alt="Perspectiva Jurídica"
+          className="absolute inset-0 w-full h-full object-cover object-[center_65%] pointer-events-none"
+        />
+        <div className="absolute inset-0 bg-[#e9ecef]/15 backdrop-blur-[1px] pointer-events-none"></div>
 
         <div className="relative z-10 max-w-[1500px] mx-auto">
           {/* Header de la sección */}
@@ -99,7 +106,7 @@ export default function NoticiasTestimonios() {
                 href={item.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group relative bg-white/70 hover:bg-white border border-neutral-300/80 hover:border-neutral-400/80 p-8 sm:p-10 flex flex-col justify-between transition-all duration-300 hover:shadow-2xl hover:-translate-y-1 cursor-pointer min-h-[380px]"
+                className="group relative bg-white/85 hover:bg-white border border-neutral-300/80 hover:border-neutral-400/80 p-8 sm:p-10 flex flex-col justify-between transition-all duration-300 hover:shadow-2xl hover:-translate-y-1 cursor-pointer min-h-[380px]"
               >
                 <div>
                   <div className="w-8 h-[2px] bg-[#C29B61] mb-6"></div>
@@ -137,8 +144,15 @@ export default function NoticiasTestimonios() {
       </section>
 
       {/* 2. Sección Testimonial / Cita */}
-      <section className="bg-white py-28 px-6 text-center border-t border-neutral-200">
-        <div className="max-w-4xl mx-auto">
+      <section className="relative bg-white py-28 px-6 text-center border-t border-neutral-200 overflow-hidden">
+       <img
+          src={testimoniosBg}
+          alt="Instalaciones Lugo Lex"
+          className="absolute inset-0 w-full h-full object-cover object-[center_37%] pointer-events-none"
+        />
+        <div className="absolute inset-0 bg-white/20 backdrop-blur-[1px] pointer-events-none"></div>
+
+        <div className="relative z-10 max-w-4xl mx-auto">
           <blockquote className="text-2xl sm:text-3xl xl:text-4xl font-serif italic text-neutral-800 leading-relaxed font-light mb-12">
             {t.testimonio.texto}
           </blockquote>
@@ -158,7 +172,7 @@ export default function NoticiasTestimonios() {
           </div>
 
           <div className="flex justify-center items-center gap-4 mt-12">
-            <button type="button" className="w-8 h-8 border border-neutral-300 hover:border-black flex items-center justify-center text-xs text-neutral-600 transition">
+            <button type="button" className="w-8 h-8 border border-neutral-300 hover:border-black bg-white/70 flex items-center justify-center text-xs text-neutral-600 transition">
               ‹
             </button>
             <div className="flex items-center gap-1.5">
@@ -166,7 +180,7 @@ export default function NoticiasTestimonios() {
               <span className="w-2 h-1 bg-neutral-300 rounded-full"></span>
               <span className="w-2 h-1 bg-neutral-300 rounded-full"></span>
             </div>
-            <button type="button" className="w-8 h-8 border border-neutral-300 hover:border-black flex items-center justify-center text-xs text-neutral-600 transition">
+            <button type="button" className="w-8 h-8 border border-neutral-300 hover:border-black bg-white/70 flex items-center justify-center text-xs text-neutral-600 transition">
               ›
             </button>
           </div>

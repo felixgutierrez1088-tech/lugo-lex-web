@@ -1,5 +1,6 @@
 import React from 'react';
 import { useLanguage } from './LanguageContext';
+import mediacionBg from './assets/mediacion-bg.jpg.jpeg';
 
 export default function CentroMediacion() {
   const { t } = useLanguage();
@@ -23,8 +24,13 @@ export default function CentroMediacion() {
       {/* 2. Sección Dividida: Cita + Información IJA */}
       <div className="max-w-[1500px] mx-auto grid grid-cols-1 lg:grid-cols-2 border-t border-neutral-900 min-h-[600px]">
         {/* Lado Izquierdo (Fondo arquitectónico oscuro con cita sin emoji ni Principio Rector) */}
-        <div className="relative bg-[#111215] p-10 sm:p-16 xl:p-20 flex flex-col justify-end border-b lg:border-b-0 lg:border-r border-neutral-900">
-          <div className="absolute inset-0 bg-neutral-950/60 backdrop-brightness-75 pointer-events-none"></div>
+        <div className="relative overflow-hidden bg-[#111215] p-10 sm:p-16 xl:p-20 flex flex-col justify-end border-b lg:border-b-0 lg:border-r border-neutral-900">
+          <img
+            src={mediacionBg}
+            alt="Centro de Mediación"
+            className="absolute inset-0 w-full h-full object-cover pointer-events-none"
+          />
+          <div className="absolute inset-0 bg-neutral-950/65 backdrop-brightness-75 pointer-events-none"></div>
 
           <div className="relative z-10 max-w-lg space-y-8">
             <blockquote className="text-2xl sm:text-3xl font-serif italic text-neutral-100 leading-relaxed font-light">
