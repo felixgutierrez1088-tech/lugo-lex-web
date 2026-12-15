@@ -1,8 +1,9 @@
 import React from 'react';
 import logoFirma from './assets/logo-firma.png.jpg';
 import perspectivaBg from './assets/perspectiva-bg.jpg.jpeg';
-import testimoniosBg from './assets/testimonios-bg.jpg.jpeg';
 import { useLanguage } from './LanguageContext';
+import perspectivaVideo from './assets/perspectiva-bg.mp4';
+
 
 const noticiasPorIdioma = {
   ES: [
@@ -62,7 +63,7 @@ export default function NoticiasTestimonios() {
 
   return (
     <>
-     {/* 1. Sección Perspectiva Jurídica */}
+      {/* 1. Sección Perspectiva Jurídica (con imagen restaurada) */}
       <section id="noticias" className="relative py-16 px-6 sm:px-12 xl:px-16 bg-[#e9ecef] border-[20px] border-[#C29B61] overflow-hidden">
         {/* Imagen de fondo y velo sutil */}
         <img
@@ -143,44 +144,47 @@ export default function NoticiasTestimonios() {
         </div>
       </section>
 
-      {/* 2. Sección Testimonial / Cita */}
-      <section className="relative bg-white py-28 px-6 text-center border-t border-neutral-200 overflow-hidden">
-       <img
-          src={testimoniosBg}
-          alt="Instalaciones Lugo Lex"
-          className="absolute inset-0 w-full h-full object-cover object-[center_37%] pointer-events-none"
+      {/* 2. Sección Testimonial / Cita (con video de fondo) */}
+      <section className="relative bg-[#0b0c0e] py-28 px-6 text-center border-t border-neutral-800 overflow-hidden">
+        <video
+          src={perspectivaVideo}
+          autoPlay
+          loop
+          muted
+          playsInline
+          className="absolute inset-0 w-full h-full object-cover object-center pointer-events-none"
         />
-        <div className="absolute inset-0 bg-white/20 backdrop-blur-[1px] pointer-events-none"></div>
+        <div className="absolute inset-0 bg-[#0b0c0e]/55 pointer-events-none"></div>
 
         <div className="relative z-10 max-w-4xl mx-auto">
-          <blockquote className="text-2xl sm:text-3xl xl:text-4xl font-serif italic text-neutral-800 leading-relaxed font-light mb-12">
+          <blockquote className="text-2xl sm:text-3xl xl:text-4xl font-serif italic text-white leading-relaxed font-light mb-12 drop-shadow-md">
             {t.testimonio.texto}
           </blockquote>
 
           <div className="flex flex-col items-center gap-2">
-            <h4 className="text-sm font-bold tracking-wider text-neutral-900 uppercase">
+            <h4 className="text-sm font-bold tracking-wider text-white uppercase">
               {t.testimonio.puesto}
             </h4>
-            <div className="flex items-center gap-4 text-xs text-neutral-500">
+            <div className="flex items-center gap-4 text-xs text-neutral-300">
               <span className="w-8 h-[1px] bg-[#C29B61]"></span>
               <span>{t.testimonio.empresa}</span>
               <span className="w-8 h-[1px] bg-[#C29B61]"></span>
             </div>
-            <span className="text-[10px] tracking-[0.2em] uppercase text-[#A88246] font-semibold mt-1">
+            <span className="text-[10px] tracking-[0.2em] uppercase text-[#C29B61] font-semibold mt-1">
               {t.testimonio.categoria}
             </span>
           </div>
 
           <div className="flex justify-center items-center gap-4 mt-12">
-            <button type="button" className="w-8 h-8 border border-neutral-300 hover:border-black bg-white/70 flex items-center justify-center text-xs text-neutral-600 transition">
+            <button type="button" className="w-8 h-8 border border-[#C29B61]/60 hover:border-[#C29B61] bg-black/50 hover:bg-[#C29B61] text-white hover:text-black flex items-center justify-center text-xs transition cursor-pointer">
               ‹
             </button>
             <div className="flex items-center gap-1.5">
               <span className="w-6 h-1 bg-[#C29B61] rounded-full"></span>
-              <span className="w-2 h-1 bg-neutral-300 rounded-full"></span>
-              <span className="w-2 h-1 bg-neutral-300 rounded-full"></span>
+              <span className="w-2 h-1 bg-neutral-500 rounded-full"></span>
+              <span className="w-2 h-1 bg-neutral-500 rounded-full"></span>
             </div>
-            <button type="button" className="w-8 h-8 border border-neutral-300 hover:border-black bg-white/70 flex items-center justify-center text-xs text-neutral-600 transition">
+            <button type="button" className="w-8 h-8 border border-[#C29B61]/60 hover:border-[#C29B61] bg-black/50 hover:bg-[#C29B61] text-white hover:text-black flex items-center justify-center text-xs transition cursor-pointer">
               ›
             </button>
           </div>
@@ -249,7 +253,7 @@ export default function NoticiasTestimonios() {
               <li className="flex items-start gap-3">
                 <span className="text-[#C29B61] text-sm mt-0.5">📍</span>
                 <a
-                  href="https://www.google.com/maps/search/?api=1&query=Federico+E.+Ibarra+1073,+Col.+Santa+Mónica,+Guadalajara,+Jalisco+44220"
+                  href="https://maps.app.goo.gl/k93djnBi8AgU5iS56"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-[#C29B61] transition group"

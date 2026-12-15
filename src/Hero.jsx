@@ -13,7 +13,7 @@ export default function Hero() {
       <div 
         className="relative text-white p-8 sm:p-14 xl:p-20 flex flex-col justify-between overflow-hidden bg-cover bg-center"
         style={{
-          backgroundImage: `linear-gradient(rgba(17, 18, 21, 0.88), rgba(17, 18, 21, 0.94)), url(${heroBg})`
+          backgroundImage: `linear-gradient(rgba(17, 18, 21, 0.50), rgba(17, 18, 21, 0.60)), url(${heroBg})`
         }}
       >
         <div className="relative z-10 pt-4 space-y-6">

@@ -8,13 +8,15 @@ export default function AreasPractica() {
   if (!t || !t.areas) return null;
 
   return (
-    <section
+       <section
       id="areas"
-      className="relative py-24 border-b border-neutral-800 bg-cover bg-center bg-fixed"
+      className="relative py-24 border-b border-neutral-800 bg-cover bg-fixed"
       style={{
-        backgroundImage: `linear-gradient(rgba(15, 17, 21, 0.78), rgba(15, 17, 21, 0.88)), url(${areasBg})`
+        backgroundImage: `linear-gradient(rgba(15, 17, 21, 0.30), rgba(15, 17, 21, 0.35)), url(${areasBg})`,
+        backgroundPosition: 'center 60%'
       }}
     >
+
       <div className="relative z-10 max-w-[1500px] mx-auto px-6">
         {/* Cabecera de la sección */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end mb-16">
