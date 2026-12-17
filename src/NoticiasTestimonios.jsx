@@ -71,7 +71,7 @@ export default function NoticiasTestimonios() {
           alt="Perspectiva Jurídica"
           className="absolute inset-0 w-full h-full object-cover object-[center_65%] pointer-events-none"
         />
-        <div className="absolute inset-0 bg-[#e9ecef]/15 backdrop-blur-[1px] pointer-events-none"></div>
+        <div className="absolute inset-0 bg-[#e9ecef]/1 backdrop-blur-[1px] pointer-events-none"></div>
 
         <div className="relative z-10 max-w-[1500px] mx-auto">
           {/* Header de la sección */}
@@ -83,9 +83,10 @@ export default function NoticiasTestimonios() {
                   {idiomaActual === 'ES' ? 'Noticias y Publicaciones' : 'News & Publications'}
                 </span>
               </div>
-              <h2 className="text-3xl sm:text-5xl font-serif text-neutral-900 font-normal">
-                {idiomaActual === 'ES' ? 'Perspectiva Jurídica' : 'Legal Perspective'}
-              </h2>
+              <h2 className="text-3xl sm:text-5xl font-serif text-[#C29B61] font-normal">
+  {idiomaActual === 'ES' ? 'Perspectiva Jurídica' : 'Legal Perspective'}
+</h2>
+
             </div>
 
             {/* Controles carrusel */}

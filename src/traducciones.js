@@ -87,7 +87,7 @@ export const traducciones = {
     },
     footer: {
       centroSub: 'CENTRO DE MEDIACIÓN PRIVADO NO. 221, S.C.',
-      resumen: 'Firma jurídica, contable y centro de mediación de élite con sede en Guadalajara, Jalisco. Acreditados ante el Instituto de Justicia Alternativa.',
+      resumen: 'Firma jurídica, contable y centro de mediación privado con sede en Guadalajara, Jalisco. Acreditados ante el Instituto de Justicia Alternativa.',
       direccion: 'Federico E. Ibarra 1073, Col. Santa Mónica, Guadalajara, Jalisco CP 44220',
       telefono: '33 15 37 66 59',
       correo: 'lugolexfirmajuridicacontacto@gmail.com',
